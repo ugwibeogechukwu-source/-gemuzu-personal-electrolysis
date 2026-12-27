@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-pearl: #FAF9F6;
+  --color-pearl-surface: #FFFFFF;
+  --color-pearl-muted: #F4F1EA;
+  --color-charcoal: #2C2D30;
+  --color-charcoal-muted: #595B64;
+  --color-charcoal-subtle: #878A94;
+  --color-gold-base: #C5A059;
+  --color-gold-light: #E5C07B;
+  --color-gold-dark: #A17D38;
+}
+
+@layer utilities {
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, #dfc282 0%, #c5a059 50%, #a78239 100%);
+  }
+  .bg-gold-subtle {
+    background: linear-gradient(135deg, rgba(229, 192, 123, 0.1) 0%, rgba(197, 160, 89, 0.04) 100%);
+  }
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #b88d38 0%, #d6af3c 50%, #9e7527 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .border-gold-subtle {
+    border-color: rgba(197, 160, 89, 0.22);
+  }
+  .border-gold-glow {
+    border-color: rgba(212, 175, 55, 0.5);
+  }
+  .shadow-pearl {
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.04), 0 20px 40px -15px rgba(197, 160, 89, 0.07);
+  }
+  .shadow-pearl-hover {
+    box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.08), 0 25px 50px -20px rgba(197, 160, 89, 0.15);
+  }
+}

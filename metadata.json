@@ -1,0 +1,6 @@
+{
+  "name": "GEMUZU PERSONAL ELECTROLYSIS",
+  "description": "Official website for GEMUZU PERSONAL ELECTROLYSIS by GEMUZU BEAUTYCARE CONCEPTS. Developing a plug-in personal electrolysis device with Electrolysis, Thermolysis, and Blend modes for international launch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
